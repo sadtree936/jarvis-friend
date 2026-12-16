@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자비스 받기</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg:#0b1017; --panel:#10161f; --line:#22303f; --fg:#e6eef6; --dim:#8a9bad; --glow:#5cd6ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(1200px 600px at 50% -10%, #12324a 0%, var(--bg) 60%); color:var(--fg);
+         font-family:"Segoe UI","Malgun Gothic",sans-serif; line-height:1.6; min-height:100vh; }
+  main { max-width:720px; margin:0 auto; padding:72px 24px 56px; }
+  .orb { width:96px; height:96px; border-radius:50%; margin:0 auto 28px;
+         background:radial-gradient(circle at 50% 50%, #bff1ff 0%, var(--glow) 30%, rgba(92,214,255,.15) 62%, transparent 70%);
+         box-shadow:0 0 60px rgba(92,214,255,.45); animation:breathe 3.2s ease-in-out infinite; }
+  @keyframes breathe { 50% { transform:scale(1.06); box-shadow:0 0 90px rgba(92,214,255,.6); } }
+  h1 { text-align:center; font-size:40px; margin:0 0 8px; letter-spacing:.02em; }
+  .lead { text-align:center; color:var(--dim); margin:0 0 36px; font-size:17px; }
+  .cta { display:flex; flex-direction:column; align-items:center; gap:10px; margin-bottom:48px; }
+  .btn { display:inline-block; padding:16px 40px; border-radius:999px; background:var(--glow); color:#05202d; font-weight:700;
+         font-size:18px; text-decoration:none; box-shadow:0 8px 30px rgba(92,214,255,.35); transition:transform .15s, box-shadow .15s; }
+  .btn:hover { transform:translateY(-2px); box-shadow:0 12px 40px rgba(92,214,255,.5); }
+  .meta { color:var(--dim); font-size:14px; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:24px 28px; margin-bottom:20px; }
+  h2 { font-size:18px; margin:0 0 14px; }
+  ol { margin:0; padding-left:22px; }
+  ol li { margin-bottom:12px; }
+  ol li:last-child { margin-bottom:0; }
+  b { color:var(--fg); }
+  .note { color:var(--dim); font-size:14px; }
+  code { background:#0b1118; border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:14px; }
+  ul { margin:0; padding-left:20px; color:var(--dim); }
+  footer { text-align:center; color:var(--dim); font-size:13px; margin-top:32px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="orb" aria-hidden="true"></div>
+  <h1>자비스</h1>
+  <p class="lead">이름을 부르면 대답하는 내 PC 음성 비서</p>
+
+  <div class="cta">
+    <a class="btn" href="https://github.com/sadtree936/jarvis-friend/releases/latest/download/jarvis-setup.zip">자비스 받기</a>
+    <span class="meta">윈도우 10 · 11 (64비트) · 약 100MB · 처음 켤 때 모델 2.2GB를 더 받아요</span>
+  </div>
+
+  <section>
+    <h2>설치하는 법</h2>
+    <ol>
+      <li>위의 <b>자비스 받기</b>를 눌러 <code>jarvis-setup.zip</code>을 받아요.</li>
+      <li>압축을 풀어서 나온 <b>Jarvis</b> 폴더를 <code>C:\</code> 아래에 둬요. (예: <code>C:\Jarvis</code>)</li>
+      <li><b>친구에게 받은 키 파일</b>(<code>friend.key</code>)을 다운로드 폴더에 저장해 둬요.</li>
+      <li><code>Jarvis\app\AiBiseo.exe</code>를 켜요. 파란 경고 창이 뜨면 <b>추가 정보 → 실행</b>을 눌러요.</li>
+      <li>준비 창이 뜨면 키 파일을 저절로 넣고, 받아쓰기 · 목소리 모델을 받아요. 다 받으면 "자비스"라고 불러 보세요.</li>
+    </ol>
+    <p class="note">키 파일을 다운로드 폴더에 두지 않았으면, 준비 창에 끌어다 놓거나 '파일 고르기'로 넣으면 돼요.</p>
+  </section>
+
+  <section>
+    <h2>알아 두면 좋은 것</h2>
+    <ul>
+      <li>업데이트는 저절로 받아요. 자비스가 쉬고 있을 때 잠깐 꺼졌다가 다시 켜져요.</li>
+      <li>엔비디아 그래픽카드가 있으면 말을 빨리 알아들어요.</li>
+      <li>키 파일은 다른 사람에게 보내지 마세요.</li>
+    </ul>
+  </section>
+
+  <footer>자비스 친구판</footer>
+</main>
+</body>
+</html>
